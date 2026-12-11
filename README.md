@@ -43,7 +43,7 @@ A hacker at a live event has five questions, and the event's Slack is the wrong 
 
 **Every number traces to a source.** Every amount, date and requirement on screen points to a quoted span. "Not stated" is a value and is never filled with a guess.
 
-## Three doors, one brain
+## Three doors
 
 Every door talks to the same brain. No door has logic of its own.
 
