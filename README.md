@@ -164,10 +164,7 @@ pipeline/             the hr CLI (hr.ts) and everything behind it:
   costguard.ts        the spend guard every model client goes through
 board/                the board's page and its live and prefill scripts
 events/<slug>/config/ per-event config (tracked); captures/, data/, review/ are never tracked
-docs/designs/         the v1 and v2 design docs: every decision with its evidence
-VISION.md             the direction: what's decided, what's proposed
 DESIGN.md             the board's visual language
-TODOS.md              open work, with what each item depends on
 ```
 
 ## Limitations

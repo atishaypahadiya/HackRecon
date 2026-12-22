@@ -24,3 +24,8 @@ events/current
 
 # Third-party design screenshots used as references: kept locally, not ours to publish.
 docs/design-refs/
+CLAUDE.md
+.claude/
+TODOS.md
+VISION.md
+/docs/designs/
